@@ -1,0 +1,3 @@
+import PerceptualBiases.SmoothObserver
+import PerceptualBiases.BoundaryObserver
+import PerceptualBiases.GaussianObserver
